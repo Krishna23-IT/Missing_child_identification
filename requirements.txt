@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pandas
+matplotlib
+tensorflow
+scikit-learn
+tqdm
+flask
+mysql-connector-python
